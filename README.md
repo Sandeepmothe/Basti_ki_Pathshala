@@ -1,12 +1,35 @@
-# React + Vite
+📘 Basti Ki Pathshala Foundation Website
+---
+A responsive web application created for Basti Ki Pathshala Foundation, a youth-led NGO focused on empowering underprivileged communities through education.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project was built as part of the internship application process.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+🌐 View Live Site
+---
+[Click Here](https://bastikipathshalaweb.netlify.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+📂 Project Structure
+---
+This website includes the following key sections:
+
+✅ Home Page – Overview of the foundation with a banner and introduction
+
+✅ Volunteer Form – A form for volunteers to join the initiative
+
+✅ About Us – Mission, values, and story of the foundation
+
+✅ Navigation Bar – Responsive links for all pages
+
+✅ Footer – Social media links and credits
+
+🚀 Tech Stack
+---
+
+React (Vite),
+Tailwind CSS,
+Netlify
+
